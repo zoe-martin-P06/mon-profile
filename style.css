@@ -1,0 +1,101 @@
+body {
+	background-color:#F0F2F1;
+	color: hotpink;
+	font-family: Helvetica;
+}	
+
+h1, h2, h3 {
+	font-family:'Roboto', sans-serif;
+}
+
+
+h1{
+	color: blue;
+	font-size: 32px; 
+}
+
+h2{
+	color: rgb(100,100,100);
+	font-size: 24px;
+	font-weight: lighter;
+}
+
+a {
+	text-decoration: none;
+	color: blue;
+	font-weight: bold;
+}
+a:hover {
+color: red;
+}
+/* Custom design with class (99% of your design) */
+•container { 
+	width: 700px;
+	margin: 40px auto;
+｝
+
+@media (max-width: 760px) {
+	.container { 
+		width: 600px;
+	}
+}
+@media (max-width: 500px) {
+	.container { 
+		width: 400px;
+	}
+}
+.card-white {
+	background: white;
+	padding: 60px; margin: 50px;
+	box-shadow: 0px 10px 30px rgba(0,0,0,10) ; 
+	border-radius:90px;
+	text-align: center;
+}
+
+.img-circle {
+	border-radius: 50%;
+}
+.btn-blue {
+	background: white;
+	padding: 60px; margin: 50px;
+	box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+	border-radius: 90px
+}
+.btn-blue: hover {
+	background-color : white;
+	color: pink;
+}
+
+•list-inline {
+	list-style: none; 
+	padding-left: 0px;
+{
+
+.list-inline li {
+	display: inline; 
+	padding: 10px;
+}
+
+•list-inline i {
+ font-size: 50px;
+ color: blue;
+ }
+
+.list-inline i:hover {
+color: pink;
+}
+
+#introduction p {
+margin-bottom: 40px;
+}
+
+
+
+
+
+
+
+
+
+
+
